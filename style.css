@@ -1,0 +1,26 @@
+:root{font:17px/1.8 system-ui,"Malgun Gothic",sans-serif;color:#1c2026;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere}
+body{width:min(760px,89%);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.875rem}
+header{padding:24px 0;border-bottom:1px solid #e6e8ea}
+footer{padding:24px 0 36px;color:#545e68;border-top:1px solid #e6e8ea}
+a{color:#ab2c1b;text-underline-offset:4px}
+header a,footer a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem}
+.brand:before{content:"";width:26px;height:26px;background:#fa472e;clip-path:polygon(6% 0,98% 50%,6% 100%)}
+main{padding:clamp(44px,8vw,84px) 0}
+h1,h2,p,ol{margin:0}
+h1{font-size:clamp(1.9rem,6.5vw,3.65rem);line-height:1.22;letter-spacing:-.065em;margin:12px 0 22px}
+h2{font-size:1.3rem;line-height:1.4;margin:42px 0 14px;letter-spacing:-.04em}
+p,aside{color:#4b5560}
+p+p{margin-top:14px}
+.hero>p:last-child{font-size:1.12rem;max-width:36em}
+.eyebrow{font-size:.88rem;color:#ba301e;font-weight:700}
+.flow{margin-top:64px}
+ol{list-style:none;counter-reset:step;padding:0}
+li{padding:22px 0 22px 53px;border-top:1px solid #e6e8ea;position:relative;counter-increment:step}
+li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;color:#ba301e;font-weight:700;font-variant-numeric:tabular-nums}
+li p{margin-top:4px}
+aside{background:#f6f7f8;border-radius:12px;padding:20px 24px;margin-top:24px;font-size:.93rem}
+.policy h1{font-size:clamp(1.9rem,5vw,2.7rem)}
+@media(max-width:520px){:root{font-size:15px}li{padding-left:34px}.brand{gap:5px}.brand:before{width:20px;height:20px}}
